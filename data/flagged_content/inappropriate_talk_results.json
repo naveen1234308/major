@@ -1,0 +1,18 @@
+[
+    {
+        "file": "file16_chunk1.txt",
+        "content": "sandeep please dont ever make a film centric film i have an idea can you give me a vague idea i cant say anything but i want to prove a point i have an idea",
+        "model_output": {
+            "label": "non-offensive",
+            "score": 0.8746063113212585
+        }
+    },
+    {
+        "file": "file16_chunk2.txt",
+        "content": "i bow to the lord of the universe i bow to the lord of the universe i bow to the lord of the universe i bow to the lord of the universe",
+        "model_output": {
+            "label": "non-offensive",
+            "score": 0.8400986194610596
+        }
+    }
+]

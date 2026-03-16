@@ -1,0 +1,29 @@
+# Core utilities
+numpy
+joblib
+json5
+
+# Audio processing
+librosa
+soundfile
+pydub
+
+noisereduce
+
+# NLP & Transformers
+transformers
+torch
+tensorflow
+
+# Language detection
+langdetect
+
+# Machine Learning
+scikit-learn
+
+# Visualization
+matplotlib
+
+# Others (if needed)
+regex
+docx
